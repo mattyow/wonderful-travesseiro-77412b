@@ -452,6 +452,16 @@ const BOOKS = [
     "publicationYear": 1991
   },
   {
+    "title": "A Song for Everyone",
+    "author": "John Lingan",
+    "isbn": "9780306846717",
+    "genres": [
+      "Nonfiction"
+    ],
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780306846717-L.jpg?default=false",
+    "publicationYear": 2022
+  },
+  {
     "title": "A Swim in a Pond in the Rain",
     "author": "George Saunders",
     "isbn": "9781984856029",
@@ -3496,6 +3506,17 @@ const BOOKS = [
     "publicationYear": 2024
   },
   {
+    "title": "Jawbone",
+    "author": "Mónica Ojeda",
+    "additionalAuthors": "Sarah Booker",
+    "isbn": "9781566896214",
+    "genres": [
+      "Fiction"
+    ],
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9781566896214-L.jpg?default=false",
+    "publicationYear": 2022
+  },
+  {
     "title": "Jay’s Journal of Anomalies",
     "author": "Ricky Jay",
     "isbn": "9781593720001",
@@ -3612,6 +3633,16 @@ const BOOKS = [
     ],
     "coverUrl": "https://images-us.bookshop.org/ingram/9781784885465.jpg",
     "publicationYear": 2023
+  },
+  {
+    "title": "Kingdom Under Glass",
+    "author": "Jay Kirk",
+    "isbn": "9780805092820",
+    "genres": [
+      "Nonfiction"
+    ],
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780805092820-L.jpg?default=false",
+    "publicationYear": 2010
   },
   {
     "title": "Komodo",
@@ -4628,7 +4659,8 @@ const BOOKS = [
     "genres": [
       "Fiction"
     ],
-    "coverUrl": "https://images-us.bookshop.org/ingram/9781967756001.jpg"
+    "coverUrl": "https://images-us.bookshop.org/ingram/9781967756001.jpg",
+    "publicationYear": 2025
   },
   {
     "title": "Mouthful of Birds",
@@ -5319,6 +5351,16 @@ const BOOKS = [
     "coverUrl": "https://images-us.bookshop.org/ingram/9781590217863.jpg"
   },
   {
+    "title": "Parable of the Sower",
+    "author": "Octavia Butler",
+    "isbn": "9781538732182",
+    "genres": [
+      "Fiction"
+    ],
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9781538732182-L.jpg?default=false",
+    "publicationYear": 1993
+  },
+  {
     "title": "Paul Rand: A Designer’s Art",
     "author": "Paul Rand",
     "additionalAuthors": "Steven Heller",
@@ -5821,6 +5863,16 @@ const BOOKS = [
       "Japanese miniaturism"
     ],
     "coverUrl": "https://images-us.bookshop.org/ingram/9781250375988.jpg"
+  },
+  {
+    "title": "Root Rot",
+    "author": "Saskia Nislow",
+    "isbn": "9781951971250",
+    "genres": [
+      "Fiction"
+    ],
+    "coverUrl": "https://images-us.bookshop.org/ingram/9781951971250.jpg",
+    "publicationYear": 2025
   },
   {
     "title": "Saguaro",
@@ -6924,6 +6976,15 @@ const BOOKS = [
     ],
     "coverUrl": "https://covers.openlibrary.org/b/isbn/9781400065677-L.jpg?default=false",
     "publicationYear": 2014
+  },
+  {
+    "title": "The Book of Records",
+    "author": "Madeleine Thien",
+    "isbn": "9781324130703",
+    "genres": [
+      "Fiction"
+    ],
+    "coverUrl": "https://images-us.bookshop.org/ingram/9781324130703.jpg"
   },
   {
     "title": "The Box Man",
@@ -9119,6 +9180,16 @@ const BOOKS = [
     "publicationYear": 2016
   },
   {
+    "title": "The Rise and Fall of the Dinosaurs",
+    "author": "Stephen L. Brusatte",
+    "isbn": "9780062490438",
+    "genres": [
+      "Nonfiction"
+    ],
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780062490438-L.jpg?default=false",
+    "publicationYear": 2019
+  },
+  {
     "title": "The River Has Roots",
     "author": "Amal El-Mohtar",
     "isbn": "9781250363688",
@@ -9773,6 +9844,15 @@ const BOOKS = [
     ],
     "coverUrl": "https://covers.openlibrary.org/b/isbn/9780804171533-L.jpg?default=false",
     "publicationYear": 2016
+  },
+  {
+    "title": "The Wax Child",
+    "author": "Olga Ravn",
+    "isbn": "9780811240871",
+    "genres": [
+      "Fiction"
+    ],
+    "coverUrl": "https://images-us.bookshop.org/ingram/9780811240871.jpg"
   },
   {
     "title": "The Wayfinder",

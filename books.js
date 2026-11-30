@@ -403,6 +403,14 @@ const BOOKS = [
     ]
   },
   {
+    "title": "A Song for Everyone",
+    "author": "John Lingan",
+    "isbn": "9780306846717",
+    "genres": [
+      "Nonfiction"
+    ]
+  },
+  {
     "title": "A Swim in a Pond in the Rain",
     "author": "George Saunders",
     "isbn": "9781984856029",
@@ -3111,6 +3119,15 @@ const BOOKS = [
     ]
   },
   {
+    "title": "Jawbone",
+    "author": "Mónica Ojeda",
+    "additionalAuthors": "Sarah Booker",
+    "isbn": "9781566896214",
+    "genres": [
+      "Fiction"
+    ]
+  },
+  {
     "title": "Jay’s Journal of Anomalies",
     "author": "Ricky Jay",
     "isbn": "9781593720001",
@@ -3212,6 +3229,14 @@ const BOOKS = [
       "Color in the home",
       "Modern interiors",
       "Visual courage"
+    ]
+  },
+  {
+    "title": "Kingdom Under Glass",
+    "author": "Jay Kirk",
+    "isbn": "9780805092820",
+    "genres": [
+      "Nonfiction"
     ]
   },
   {
@@ -4731,6 +4756,14 @@ const BOOKS = [
     ]
   },
   {
+    "title": "Parable of the Sower",
+    "author": "Octavia Butler",
+    "isbn": "9781538732182",
+    "genres": [
+      "Fiction"
+    ]
+  },
+  {
     "title": "Paul Rand: A Designer’s Art",
     "author": "Paul Rand",
     "additionalAuthors": "Steven Heller",
@@ -5178,6 +5211,14 @@ const BOOKS = [
       "Quiet menace",
       "Small cruelties",
       "Japanese miniaturism"
+    ]
+  },
+  {
+    "title": "Root Rot",
+    "author": "Saskia Nislow",
+    "isbn": "9781951971250",
+    "genres": [
+      "Fiction"
     ]
   },
   {
@@ -6159,6 +6200,14 @@ const BOOKS = [
       "Hidden cosmic war",
       "Late-century collapse",
       "A life across decades"
+    ]
+  },
+  {
+    "title": "The Book of Records",
+    "author": "Madeleine Thien",
+    "isbn": "9781324130703",
+    "genres": [
+      "Fiction"
     ]
   },
   {
@@ -8108,6 +8157,14 @@ const BOOKS = [
     ]
   },
   {
+    "title": "The Rise and Fall of the Dinosaurs",
+    "author": "Stephen L. Brusatte",
+    "isbn": "9780062490438",
+    "genres": [
+      "Nonfiction"
+    ]
+  },
+  {
     "title": "The River Has Roots",
     "author": "Amal El-Mohtar",
     "isbn": "9781250363688",
@@ -8686,6 +8743,14 @@ const BOOKS = [
       "American Southwest in collapse",
       "Corporate power",
       "Climate noir"
+    ]
+  },
+  {
+    "title": "The Wax Child",
+    "author": "Olga Ravn",
+    "isbn": "9780811240871",
+    "genres": [
+      "Fiction"
     ]
   },
   {
